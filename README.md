@@ -1,6 +1,6 @@
 # TempEnsLearnAgg - Multi-Modal Motion Prediction using Temporal Ensembling with Learning-based Aggregation
 
-**[2024/05/22]** The [model checkpoint]((https://drive.google.com/drive/folders/17ksxYqP1HRV_mIUrKLb-wSljavdUmiz_?usp=drive_link)) is released. Give it a try!  
+**[2024/05/22]** The [model checkpoint](https://drive.google.com/drive/folders/1S5SVOpn63lXwZdEPf-N4iDUi2dU93KV9?usp=sharing) is released. Give it a try!  
 
 ## Highlights
 ![](assets/issue-illustration.png)
@@ -22,7 +22,7 @@ Alternatively, you can configure the environment in your favorite way. Installin
 **Step 3**: install the [Argoverse 2 API](https://github.com/argoverse/av2-api) and download the [Argoverse 2 Motion Forecasting Dataset](https://www.argoverse.org/av2.html) following the [Argoverse 2 User Guide](https://argoverse.github.io/user-guide/getting_started.html).
 
 ## Prerequisite
-**Step 1**: download the pretrained base model weights and structure files as shown below : [Download Link](https://drive.google.com/drive/folders/1CctnRBY4z1ijzZBaGzuqgNBWdJe9EPTj?usp=sharing)
+**Step 1**: download the pretrained base model weights and structure files as shown below : [Download Link](https://drive.google.com/drive/folders/1S5SVOpn63lXwZdEPf-N4iDUi2dU93KV9?usp=sharing)
 
 ```
 .
